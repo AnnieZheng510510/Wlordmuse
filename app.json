@@ -1,0 +1,46 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/exhibition/exhibition",
+    "pages/workshop/workshop",
+    "pages/workshop/face-painting-workshop",
+    "pages/workshop/face-template-select",
+    "pages/workshop/flower-workshop",
+    "pages/workshop/lion-skeleton",
+    "pages/workshop/lion-workshop",
+    "pages/workshop/lion-coloring",
+    "pages/collection/collection",
+    "pages/page_face_choose/page_face_choose",
+    "pages/page_face_paint/page_face_paint",
+    "pages/face-template-gallery/face-template-gallery",
+    "pages/test/test"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "非遗寻趣·指尖传情",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#666",
+    "selectedColor": "#3D7EFF",
+    "backgroundColor": "#F9F4E8",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "非遗博物馆"
+      },
+      {
+        "pagePath": "pages/workshop/workshop",
+        "text": "数字工坊"
+      },
+      {
+        "pagePath": "pages/collection/collection",
+        "text": "我的藏阁"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}

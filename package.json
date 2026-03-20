@@ -1,0 +1,22 @@
+{
+  "name": "huayunshihun",
+  "version": "1.0.0",
+  "description": "花韵狮魂·面谱新生 - 深港澳非遗数字体验小程序",
+  "main": "app.js",
+  "scripts": {
+    "dev": "echo '微信小程序开发模式'",
+    "build": "echo '构建小程序'",
+    "lint": "echo '代码检查'"
+  },
+  "keywords": [
+    "非遗",
+    "微信小程序",
+    "文化体验",
+    "深港澳"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "miniprogram-api-typings": "^3.12.0"
+  }
+}
