@@ -1,0 +1,4 @@
+<view class="coin-container">
+  <text class="coin-emoji">💰</text>
+  <text class="coin-balance">{{coins}}</text>
+</view>

@@ -1,8 +1,15 @@
 {
   "pages": [
+    "pages/intro/intro",
+    "pages/dialogue/dialogue",
+    "pages/navigator/navigator",
+    "pages/quiz/quiz",
     "pages/index/index",
-    "pages/exhibition/exhibition",
-    "pages/workshop/workshop",
+    "pages/africa/africa",
+    "pages/europe/europe",
+    "pages/america/america",
+    "pages/shop/shop",
+    "pages/workshop/workshop","pages/exhibition/exhibition",
     "pages/workshop/face-painting-workshop",
     "pages/workshop/face-template-select",
     "pages/workshop/flower-workshop",
@@ -13,13 +20,17 @@
     "pages/page_face_choose/page_face_choose",
     "pages/page_face_paint/page_face_paint",
     "pages/face-template-gallery/face-template-gallery",
-    "pages/test/test"
+    "pages/test/test",
+    "pages/diqiu/diqiu"
   ],
   "window": {
     "backgroundTextStyle": "light",
     "navigationBarBackgroundColor": "#fff",
     "navigationBarTitleText": "非遗寻趣·指尖传情",
     "navigationBarTextStyle": "black"
+  },
+  "usingComponents": {
+    "coin-display": "/components/coin-display/coin-display"
   },
   "tabBar": {
     "custom": true,
@@ -29,16 +40,20 @@
     "borderStyle": "black",
     "list": [
       {
-        "pagePath": "pages/index/index",
-        "text": "非遗博物馆"
+        "pagePath": "pages/navigator/navigator",
+        "text": "世界地图"
       },
       {
-        "pagePath": "pages/workshop/workshop",
-        "text": "数字工坊"
+        "pagePath": "pages/shop/shop",
+        "text": "非遗商店"
       },
       {
         "pagePath": "pages/collection/collection",
-        "text": "我的藏阁"
+        "text": "我的宝库"
+      },
+      {
+        "pagePath": "pages/quiz/quiz",
+        "text": "文化答题"
       }
     ]
   },
